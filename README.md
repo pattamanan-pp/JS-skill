@@ -1,3 +1,3 @@
 # JS-skill
-Practice Java programming every day.
+Practice JavaScript programming every day.
 
