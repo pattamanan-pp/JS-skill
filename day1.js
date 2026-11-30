@@ -11,3 +11,9 @@ console.log(10+5);
 console.log(3-2);
 console.log(25*2);
 
+//ex4
+console.log("JavaScript");
+console.log(100);
+console.log(1000/5);
+
+
