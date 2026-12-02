@@ -18,5 +18,13 @@ console.log(score);
 score = 100;
 console.log(score);
 
+//4
+let a = 10;
+let b = 5;
+console.log(a+b);
+console.log(a-b);
+console.log(a*b);
+console.log(a/b);
+
 
 
