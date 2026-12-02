@@ -35,3 +35,4 @@ console.log(myname);
 console.log(myage);
 console.log(myuniversity);
 console.log(myhobby);
+
