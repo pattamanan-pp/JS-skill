@@ -3,9 +3,13 @@
 // var	วิธีประกาศตัวแปรแบบเก่า
 
 //1
-const name = "Dada";
+let name = "Dada";
 let age = 19;
 console.log(name);
 console.log(age);
+
+//2
+const university = "Mahidol University";
+console.log(university);
 
 
