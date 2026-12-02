@@ -12,4 +12,11 @@ console.log(age);
 const university = "Mahidol University";
 console.log(university);
 
+//3
+let score = 50;
+console.log(score);
+score = 100;
+console.log(score);
+
+
 
