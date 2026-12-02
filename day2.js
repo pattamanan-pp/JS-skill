@@ -26,5 +26,12 @@ console.log(a-b);
 console.log(a*b);
 console.log(a/b);
 
-
-
+//5
+let myname = "Dada";
+let myage = 19;
+const myuniversity = "Mahidol University";
+const myhobby = "reading"
+console.log(myname);
+console.log(myage);
+console.log(myuniversity);
+console.log(myhobby);
