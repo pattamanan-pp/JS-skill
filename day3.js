@@ -22,16 +22,12 @@ console.log("===========");
 age = 19;
 score = 80;
 console.log(age>=18 && score ===100);
+console.log(age < 18 || score >= 90);
 console.log("===========");
 
-
-
-
-
-
-
-
-
-
-
-
+//5
+let name = "Dada";
+age = 19;
+let university = "Mahidol University";
+console.log(name +" "+ university);
+console.log(age>=18);
