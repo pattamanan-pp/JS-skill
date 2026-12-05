@@ -13,6 +13,11 @@ console.log(age>=18);
 console.log("===========");
 
 //3
+let score = 75;
+console.log(score>=50);
+console.log(score===100);
+
+
 
 
 
