@@ -6,6 +6,11 @@ console.log(a>b);
 console.log(a<b);
 console.log(a===b);
 
+//2
+let age = 19;
+console.log(age>=18);
+
+
 
 
 
