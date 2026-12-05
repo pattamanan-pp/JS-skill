@@ -16,6 +16,19 @@ console.log("===========");
 let score = 75;
 console.log(score>=50);
 console.log(score===100);
+console.log("===========");
+
+//4
+age = 19;
+score = 80;
+console.log(age>=18 && score ===100);
+console.log("===========");
+
+
+
+
+
+
 
 
 
