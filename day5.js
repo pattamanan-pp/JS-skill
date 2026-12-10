@@ -23,3 +23,12 @@ while(i <= 5){
     console.log(i);
     i++
 };
+console.log("===============");
+
+//5
+let sum = 0;
+for (let i = 1; i <= 10; i++) {
+    sum += i
+}
+
+console.log(sum);
