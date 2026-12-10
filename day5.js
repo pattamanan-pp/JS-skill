@@ -16,3 +16,10 @@ for (let i = 2; i <= 10; i+=2) {
     console.log(i);
 }
 console.log("===============");
+
+//4
+let i =1;
+while(i <= 5){
+    console.log(i);
+    i++
+};
