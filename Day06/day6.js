@@ -22,3 +22,12 @@ function add(a, b) {
 
 let result = add(10, 20);
 console.log(result);
+
+//4
+
+function multiple(a, b) {
+    return a + b;
+}
+
+let 4 = add(10, 20);
+console.log(result);
