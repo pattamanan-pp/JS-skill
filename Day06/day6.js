@@ -5,3 +5,11 @@ function sayHello() {
 }
 
 sayHello();
+
+//2
+
+function showName(name) {
+    console.log("Hello "+ name);
+}
+showName("Dada")
+showName("John")
