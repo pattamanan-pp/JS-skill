@@ -26,8 +26,8 @@ console.log(result);
 //4
 
 function multiple(a, b) {
-    return a + b;
+    return a * b;
 }
 
-let 4 = add(10, 20);
+result = multiple(5,4)
 console.log(result);
