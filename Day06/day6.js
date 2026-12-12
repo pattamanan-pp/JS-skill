@@ -25,9 +25,25 @@ console.log(result);
 
 //4
 
-function multiple(a, b) {
+function multiply(a, b) {
     return a * b;
 }
 
 result = multiple(5,4)
 console.log(result);
+
+//5
+
+function checkNumber(num) {
+    if (num % 2 === 0) {
+        console.log("Even");
+    }
+    else{
+        console.log("Odd");
+        
+    }
+}
+
+checkNumber(10);
+checkNumber(7);
+checkNumber(20);
