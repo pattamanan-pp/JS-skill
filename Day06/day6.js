@@ -43,7 +43,6 @@ function checkNumber(num) {
         
     }
 }
-
 checkNumber(10);
 checkNumber(7);
 checkNumber(20);
