@@ -1,3 +1,8 @@
 //1
 let fruits = ["Apple", "Banana", "Mango"];
 console.log(fruits);
+
+//2
+let colors = ["Red", "Blue", "Green", "Yellow"];
+console.log(colors[0]);
+console.log(colors[3]);
