@@ -13,3 +13,9 @@ numbers.push(40);
 numbers.push(50);
 
 console.log(numbers);
+
+//4
+let animals = ["Cat", "Dog", "Bird", "Fish"];
+animals.pop();
+
+console.log(animals);
