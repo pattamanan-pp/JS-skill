@@ -19,3 +19,14 @@ let animals = ["Cat", "Dog", "Bird", "Fish"];
 animals.pop();
 
 console.log(animals);
+
+//5
+let scores = [80, 75, 90, 85, 100];
+let sum = 0;
+
+for (let i = 0; i < scores.length; i++) {
+    console.log(scores[i]);
+    sum += scores[i];
+}
+
+console.log("Total: " + sum);
