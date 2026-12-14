@@ -6,3 +6,10 @@ console.log(fruits);
 let colors = ["Red", "Blue", "Green", "Yellow"];
 console.log(colors[0]);
 console.log(colors[3]);
+
+//3
+let numbers = [10, 20, 30];
+numbers.push(40);
+numbers.push(50);
+
+console.log(numbers);
