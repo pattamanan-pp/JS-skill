@@ -22,3 +22,4 @@ const car = {
 console.log(car.brand);
 console.log(car.model);
 
+//3
