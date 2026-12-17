@@ -13,3 +13,12 @@ console.log(student.hobby);
 
 
 //2
+const car = {
+    brand: "Toyota",
+    model: "Yaris",
+    year: 2024
+};
+
+console.log(car.brand);
+console.log(car.model);
+
