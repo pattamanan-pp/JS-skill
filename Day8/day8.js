@@ -34,4 +34,16 @@ console.log(product.name);
 console.log(product.price);
 console.log(product.stock);
 
+//4
+function showStudent(student) {
+    console.log("Name: " + student.name);
+    console.log("Age: " + student.age);
+}
+
+const student2 = {
+    name: "Dada",
+    age: 85
+};
+
+showStudent(student2);
 
