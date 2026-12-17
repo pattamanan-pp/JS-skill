@@ -37,13 +37,26 @@ console.log(product.stock);
 //4
 function showStudent(student) {
     console.log("Name: " + student.name);
-    console.log("Age: " + student.age);
+    console.log("Score: " + student.score);
 }
 
 const student2 = {
     name: "Dada",
-    age: 85
+    score: 85
 };
 
 showStudent(student2);
 
+//5
+const product2 = {
+    name: "Keyboard",
+    price: 1500,
+    quantity: 3
+};
+
+function calculateTotal(product) {
+    return product.price * product.quantity;
+}
+
+console.log("Product: " + product2.name);
+console.log("Total: " + calculateTotal(product2));
