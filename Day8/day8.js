@@ -23,3 +23,15 @@ console.log(car.brand);
 console.log(car.model);
 
 //3
+const product = {
+    name: "Laptop",
+    price: 20000
+};
+
+product.price = 18000;
+product.stock = 5;
+console.log(product.name);
+console.log(product.price);
+console.log(product.stock);
+
+
